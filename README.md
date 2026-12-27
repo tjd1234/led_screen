@@ -3,21 +3,35 @@
 A 32 x 32 LED screen, shown in your web browser, that you control by printing
 numbers from a C++ program.
 
-You need a C++ compiler, Python 3.8 or later, and a web browser. There is
-nothing else to install.
+You need a C++ compiler, `make`, Python 3.8 or later, and a web browser. There
+is nothing else to install.
 
 ## Try it
 
 In a terminal, in this folder:
 
-    g++ examples/bouncing_ball.cpp -o bouncing_ball.out
-    python3 screen.py ./bouncing_ball.out
+    cd examples
+    make bouncing_ball
+    python3 ../screen.py ./bouncing_ball
+
+`make` compiles `bouncing_ball.cpp` using the course makefile, which is in the
+`examples` folder. The `../` is there because `screen.py` is one folder up.
 
 The screen opens in your browser. If it doesn't, open the address printed in
 the terminal. Press Ctrl-C in the terminal to stop. (On Windows, outside of
 WSL, you may need to type `python` or `py` instead of `python3`.)
 
 Leave the browser tab open, and it will be used again the next time.
+
+## Your own programs
+
+Put `screen.py`, the `makefile`, and your `.cpp` file in the same folder. If
+your file is `my_program.cpp`, then:
+
+    make my_program
+    python3 screen.py ./my_program
+
+Run `make` again each time you change your program.
 
 ## How it works
 
@@ -41,7 +55,7 @@ To make an animation, print one frame after another. The screen shows at most
 30 frames a second, so you don't need to add pauses. Use `--fps` to change the
 speed:
 
-    python3 screen.py --fps 5 ./bouncing_ball.out
+    python3 screen.py --fps 5 ./my_program
 
 ## Examples
 
@@ -51,8 +65,19 @@ speed:
 
 ## If something goes wrong
 
+- **`make` says "No rule to make target":** check the spelling, and that
+  you're in the folder with your `.cpp` file.
+- **`make` says "Nothing to be done":** leave off the `.cpp`. It's
+  `make my_program`, not `make my_program.cpp`.
+- **The program stops with an "AddressSanitizer" message:** it used memory it
+  shouldn't have, often by going outside of an array. Check that x and y are
+  always from 0 to 31. The message is long, but near the top it says which
+  function the mistake is in.
 - **Print debugging messages with `cerr`, not `cout`.** They appear in the
   terminal. The screen expects everything from `cout` to be a pixel.
+- **Pixels are missing, or show up on the opposite side:** check for an x or y
+  outside of 0 to 31. These mistakes don't always stop the program. For
+  example, x = 32 is usually drawn at the left edge, one row down.
 - **The picture is slanted or the colors are wrong:** you're probably printing
   too many or too few numbers in each row.
 - **The picture is late:** if your program pauses or waits for input, do
