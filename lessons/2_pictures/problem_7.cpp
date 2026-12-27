@@ -23,7 +23,7 @@ Hints:
 To compile and run this in the 2_pictures folder:
 
     make problem_7
-    python3 ../../screen.py ./problem_7
+    python3 screen.py ./problem_7
 */
 
 #include <iostream>

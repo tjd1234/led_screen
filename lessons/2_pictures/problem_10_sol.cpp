@@ -23,12 +23,12 @@ Hints:
 - You don't need to add pauses, because screen.py shows at most 30 frames a
   second. To slow it down, use --fps:
 
-      python3 ../../screen.py --fps 10 ./problem_10_sol
+      python3 screen.py --fps 10 ./problem_10_sol
 
 To compile and run this in the 2_pictures folder:
 
     make problem_10_sol
-    python3 ../../screen.py ./problem_10_sol
+    python3 screen.py ./problem_10_sol
 */
 
 #include <iostream>

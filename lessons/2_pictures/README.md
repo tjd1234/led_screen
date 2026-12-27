@@ -4,7 +4,7 @@ Each question has a starter file with some hints in it. Write your answer there,
 and then compile and run it in this folder. For example, for question 1:
 
     make problem_1
-    python3 ../../screen.py ./problem_1
+    python3 screen.py ./problem_1
 
 Except for question 1, your screen should look the same as the picture.
 

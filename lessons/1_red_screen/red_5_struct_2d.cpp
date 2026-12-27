@@ -30,7 +30,7 @@ Hints:
 To compile and run this in the 1_red_screen folder:
 
     make red_5_struct_2d
-    python3 ../../screen.py ./red_5_struct_2d
+    python3 screen.py ./red_5_struct_2d
 */
 
 #include <iostream>

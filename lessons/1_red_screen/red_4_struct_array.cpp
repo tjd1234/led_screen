@@ -31,7 +31,7 @@ Hints:
 To compile and run this in the 1_red_screen folder:
 
     make red_4_struct_array
-    python3 ../../screen.py ./red_4_struct_array
+    python3 screen.py ./red_4_struct_array
 */
 
 #include <iostream>

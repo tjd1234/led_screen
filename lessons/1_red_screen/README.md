@@ -20,7 +20,7 @@ there, and then compile and run it in this folder. For example, for the first
 one:
 
     make red_1_no_array
-    python3 ../../screen.py ./red_1_no_array
+    python3 screen.py ./red_1_no_array
 
 The solutions are in the files ending in `_sol.cpp`. Try each one yourself
 first, then use the solution as a hint, or to check your work.

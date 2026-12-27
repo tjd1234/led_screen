@@ -21,7 +21,7 @@ Hints:
 To compile and run this in the 2_pictures folder:
 
     make problem_8_sol
-    python3 ../../screen.py ./problem_8_sol
+    python3 screen.py ./problem_8_sol
 */
 
 #include <iostream>

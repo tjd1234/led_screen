@@ -15,7 +15,7 @@ Hint: this needs only a small change to your answer to question 2.
 To compile and run this in the 2_pictures folder:
 
     make problem_3_sol
-    python3 ../../screen.py ./problem_3_sol
+    python3 screen.py ./problem_3_sol
 */
 
 #include <iostream>

@@ -93,7 +93,7 @@ each other, so do them in order. To run the first one:
 
     cd lessons/1_red_screen
     make red_1_no_array
-    python3 ../../screen.py ./red_1_no_array
+    python3 screen.py ./red_1_no_array
 
 The solutions are in the files ending in `_sol.cpp`. It's okay to look at them!
 Try each question yourself first, then use the solution as a hint if you're

@@ -27,7 +27,7 @@ Hints:
 To compile and run this in the 1_red_screen folder:
 
     make red_3_three_arrays_sol
-    python3 ../../screen.py ./red_3_three_arrays_sol
+    python3 screen.py ./red_3_three_arrays_sol
 */
 
 #include <iostream>

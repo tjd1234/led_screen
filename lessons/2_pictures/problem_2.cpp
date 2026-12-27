@@ -16,7 +16,7 @@ if you divide the row number by 2, using integer division?
 To compile and run this in the 2_pictures folder:
 
     make problem_2
-    python3 ../../screen.py ./problem_2
+    python3 screen.py ./problem_2
 */
 
 #include <iostream>

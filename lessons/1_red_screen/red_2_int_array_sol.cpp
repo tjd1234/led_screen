@@ -24,7 +24,7 @@ Hints:
 To compile and run this in the 1_red_screen folder:
 
     make red_2_int_array_sol
-    python3 ../../screen.py ./red_2_int_array_sol
+    python3 screen.py ./red_2_int_array_sol
 */
 
 #include <iostream>

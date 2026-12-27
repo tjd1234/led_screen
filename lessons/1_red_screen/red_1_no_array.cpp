@@ -24,12 +24,12 @@ Hints:
   If you run it with screen.py, the numbers go to the LED screen instead, and
   you will see the picture:
 
-      python3 ../../screen.py ./red_1_no_array
+      python3 screen.py ./red_1_no_array
 
 To compile and run this in the 1_red_screen folder:
 
     make red_1_no_array
-    python3 ../../screen.py ./red_1_no_array
+    python3 screen.py ./red_1_no_array
 */
 
 #include <iostream>
