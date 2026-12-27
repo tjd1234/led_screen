@@ -38,20 +38,4 @@ Try to finish all five programs before reading this.
 | **5. 2D struct array** | `pixels[y][x]` is easy to read, with no index to calculate. | It's easy to mix up x and y. You usually need a loop inside a loop. |
 
 For a screen that's all red, the first way is probably the best: it's the
-shortest, and there's no reason to store the picture. But programs often need to
-be changed.
-
-## Questions to think about
-
-How would you change each program to do the following? Which would be the easiest
-to change? Which would be the hardest?
-
-1. Make the screen blue instead of red.
-2. Make the top half of the screen red, and the bottom half white.
-3. Draw a red screen, and then draw a white rectangle on top of it.
-4. Swap the colors of two pixels.
-5. Flip a picture so that left and right are reversed.
-
-Pick one and try it!
-
-Next: [Lesson 2](../2_pictures/README.md)
+shortest, and there's no reason to store the picture. But for more complex images and animations, storing the pixels is necessary.

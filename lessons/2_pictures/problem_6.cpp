@@ -19,6 +19,9 @@ Use your function to draw these two rectangles:
 You can store the picture any way you like. See the 1_red_screen folder for some
 ideas.
 
+If you are not sure how to store the picture, we recommend an array of Pixels
+(as in red_4_struct_array). This works well for most problems.
+
 Hints:
 
 - Green is 0 255 0, and orange is 255 140 0.
