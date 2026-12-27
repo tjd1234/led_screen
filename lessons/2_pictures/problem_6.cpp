@@ -16,8 +16,8 @@ Use your function to draw these two rectangles:
 - a green one with its top left corner at (3, 4), 10 wide and 6 high
 - an orange one with its top left corner at (18, 12), 8 wide and 15 high
 
-Store the picture in a 1-dimensional array in row order, and then print the
-array.
+You can store the picture any way you like. See the 1_red_screen folder for some
+ideas.
 
 Hints:
 
@@ -25,10 +25,10 @@ Hints:
 - fill_rect should call your set_pixel function.
 - The green rectangle covers columns 3 to 12, not 3 to 13. Do you see why?
 
-To compile and run this in the lessons folder:
+To compile and run this in the 2_pictures folder:
 
     make problem_6
-    python3 ../screen.py ./problem_6
+    python3 ../../screen.py ./problem_6
 */
 
 #include <iostream>

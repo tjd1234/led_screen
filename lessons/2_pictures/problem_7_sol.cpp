@@ -8,8 +8,8 @@ Cover the screen with a red and white checkerboard. Each square of the
 checkerboard should be 4 pixels wide and 4 pixels high, and the top left square
 should be red.
 
-Store the picture in a 1-dimensional array in row order, and then print the
-array.
+This solution stores the picture in one array of ints, in row order. That's just
+one way to do it.
 
 Hints:
 
@@ -20,10 +20,10 @@ Hints:
 - Write down (column of squares) + (row of squares) for a few squares. What do
   the red ones have in common?
 
-To compile and run this in the lessons folder:
+To compile and run this in the 2_pictures folder:
 
     make problem_7_sol
-    python3 ../screen.py ./problem_7_sol
+    python3 ../../screen.py ./problem_7_sol
 */
 
 #include <iostream>

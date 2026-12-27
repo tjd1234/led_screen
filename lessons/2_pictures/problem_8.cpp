@@ -7,8 +7,8 @@ Question 8
 Make the screen fade from black at the left edge to bright red at the right
 edge. Every row should look the same.
 
-Store the picture in a 1-dimensional array in row order, and then print the
-array.
+You can store the picture any way you like. See the 1_red_screen folder for some
+ideas.
 
 Hints:
 
@@ -18,10 +18,10 @@ Hints:
 - x goes from 0 to 31, and a color value can be at most 255. What can you
   multiply x by?
 
-To compile and run this in the lessons folder:
+To compile and run this in the 2_pictures folder:
 
     make problem_8
-    python3 ../screen.py ./problem_8
+    python3 ../../screen.py ./problem_8
 */
 
 #include <iostream>

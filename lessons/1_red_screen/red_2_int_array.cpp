@@ -1,13 +1,11 @@
 /*
-problem_1.cpp
+red_2_int_array.cpp
 
-Question 1
-----------
+Red screen 2: one array of ints
+-------------------------------
 
-Make the entire screen red (or some other color you like).
-
-Store the picture in a 1-dimensional array in row order, and then print the
-array.
+Make the entire screen red. This time, first store the red, green, and blue
+values of all the pixels in one array of ints, and then print the array.
 
 Hints:
 
@@ -21,22 +19,12 @@ Hints:
   There are 32 * 32 = 1024 pixels, so the array has 1024 * 3 = 3072 values.
 
 - Print every value in the array to cout, in order, with a space or newline
-  after each one. Print nothing else to cout.
+  after each one.
 
-- If you run your program by itself, you will see all 3072 numbers in the
-  terminal:
+To compile and run this in the 1_red_screen folder:
 
-      ./problem_1
-
-  If you run it with screen.py, the numbers go to the LED screen instead, and
-  you will see the picture:
-
-      python3 ../screen.py ./problem_1
-
-To compile and run this in the lessons folder:
-
-    make problem_1
-    python3 ../screen.py ./problem_1
+    make red_2_int_array
+    python3 ../../screen.py ./red_2_int_array
 */
 
 #include <iostream>

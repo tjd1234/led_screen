@@ -7,8 +7,9 @@ examples/one_pixel
 examples/flag
 examples/row_order
 examples/bouncing_ball
-lessons/problem_*
-!lessons/problem_*.cpp
+lessons/*/red_*
+lessons/*/problem_*
+!lessons/*/*.cpp
 
 __pycache__/
 .DS_Store

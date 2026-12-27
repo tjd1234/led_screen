@@ -7,8 +7,8 @@ Question 5
 Draw a blue border, 1 pixel thick, around the edge of the screen. The pixels
 inside the border should be off.
 
-Store the picture in a 1-dimensional array in row order, and then print the
-array.
+This solution stores the picture in one array of ints, in row order. That's just
+one way to do it.
 
 Hints:
 
@@ -18,10 +18,10 @@ Hints:
 - A pixel is in the border if it is in the top row, or the bottom row, or the
   left column, or the right column. In C++, "or" is written ||.
 
-To compile and run this in the lessons folder:
+To compile and run this in the 2_pictures folder:
 
     make problem_5_sol
-    python3 ../screen.py ./problem_5_sol
+    python3 ../../screen.py ./problem_5_sol
 */
 
 #include <iostream>

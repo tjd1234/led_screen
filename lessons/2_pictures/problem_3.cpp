@@ -7,15 +7,15 @@ Question 3
 Make the first two columns of the screen red, the next two columns white, the
 next two columns red, and so on, for the entire screen.
 
-Store the picture in a 1-dimensional array in row order, and then print the
-array.
+You can store the picture any way you like. See the 1_red_screen folder for some
+ideas.
 
 Hint: this needs only a small change to your answer to question 2.
 
-To compile and run this in the lessons folder:
+To compile and run this in the 2_pictures folder:
 
     make problem_3
-    python3 ../screen.py ./problem_3
+    python3 ../../screen.py ./problem_3
 */
 
 #include <iostream>
