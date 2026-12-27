@@ -70,6 +70,11 @@ when you run them.
 
 <img src="images/flag.png" width="400" alt="The LED screen showing the flag of France">
 
+`row_order.cpp` stores a picture in a 1-dimensional array, in the same order
+the screen wants the numbers, then prints it with one loop:
+
+<img src="images/row_order.png" width="400" alt="The LED screen showing a blend of colors, with more red to the right and more green to the bottom">
+
 `bouncing_ball.cpp` is an animation. The ball keeps moving until you press
 Ctrl-C:
 

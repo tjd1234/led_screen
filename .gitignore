@@ -5,6 +5,7 @@
 *.dSYM/
 examples/one_pixel
 examples/flag
+examples/row_order
 examples/bouncing_ball
 
 __pycache__/
