@@ -6,8 +6,7 @@ Question 6
 
 Write a function that draws a filled-in rectangle:
 
-    void fill_rect(int x, int y, int width, int height,
-                   int red, int green, int blue)
+    void fill_rect(int x, int y, int width, int height, Pixel color)
 
 The top left corner of the rectangle is at (x, y).
 
@@ -16,13 +15,15 @@ Use your function to draw these two rectangles:
 - a green one with its top left corner at (3, 4), 10 wide and 6 high
 - an orange one with its top left corner at (18, 12), 8 wide and 15 high
 
-This solution stores the picture in one array of ints, in row order. That's just
-one way to do it.
+This solution stores the picture in an array of Pixels (as in
+red_4_struct_array). That's just one way to do it.
 
 Hints:
 
 - Green is 0 255 0, and orange is 255 140 0.
 - fill_rect should call your set_pixel function.
+- If you aren't using Pixels, replace the color parameter with three ints: red,
+  green, and blue.
 - The green rectangle covers columns 3 to 12, not 3 to 13. Do you see why?
 
 To compile and run this in the 2_pictures folder:
@@ -36,41 +37,49 @@ To compile and run this in the 2_pictures folder:
 using namespace std;
 
 const int SIZE = 32;
-const int NUM_VALUES = SIZE * SIZE * 3; // 3072
+const int NUM_PIXELS = SIZE * SIZE; // 1024
 
-// the red, green, and blue of each pixel, in row order
-int pixels[NUM_VALUES];
+struct Pixel
+{
+    int red;
+    int green;
+    int blue;
+};
 
-void set_pixel(int x, int y, int red, int green, int blue)
+// all the pixels, in row order
+Pixel pixels[NUM_PIXELS];
+
+void set_pixel(int x, int y, Pixel color)
 {
     // there are y full rows before this pixel, and then x more pixels
-    int i = (y * SIZE + x) * 3;
-    pixels[i] = red;
-    pixels[i + 1] = green;
-    pixels[i + 2] = blue;
+    pixels[y * SIZE + x] = color;
 }
 
 // the top left corner of the rectangle is at (x, y)
-void fill_rect(int x, int y, int width, int height,
-               int red, int green, int blue)
+void fill_rect(int x, int y, int width, int height, Pixel color)
 {
     for (int row = y; row < y + height; row++)
     {
         for (int col = x; col < x + width; col++)
         {
-            set_pixel(col, row, red, green, blue);
+            set_pixel(col, row, color);
         }
     }
 }
 
 int main()
 {
-    fill_rect(3, 4, 10, 6, 0, 255, 0);      // green
-    fill_rect(18, 12, 8, 15, 255, 140, 0);  // orange
+    const Pixel GREEN = {0, 255, 0};
+    const Pixel ORANGE = {255, 140, 0};
+
+    fill_rect(3, 4, 10, 6, GREEN);
+    fill_rect(18, 12, 8, 15, ORANGE);
 
     // print the array
-    for (int i = 0; i < NUM_VALUES; i++)
+    for (int i = 0; i < NUM_PIXELS; i++)
     {
-        cout << pixels[i] << '\n';
+        cout << pixels[i].red << ' '
+             << pixels[i].green << ' '
+             << pixels[i].blue << '\n';
     }
 }

@@ -8,8 +8,8 @@ Cover the screen with a red and white checkerboard. Each square of the
 checkerboard should be 4 pixels wide and 4 pixels high, and the top left square
 should be red.
 
-This solution stores the picture in one array of ints, in row order. That's just
-one way to do it.
+This solution stores the picture in an array of Pixels (as in
+red_4_struct_array). That's just one way to do it.
 
 Hints:
 
@@ -31,22 +31,29 @@ To compile and run this in the 2_pictures folder:
 using namespace std;
 
 const int SIZE = 32;
-const int NUM_VALUES = SIZE * SIZE * 3; // 3072
+const int NUM_PIXELS = SIZE * SIZE; // 1024
 
-// the red, green, and blue of each pixel, in row order
-int pixels[NUM_VALUES];
+struct Pixel
+{
+    int red;
+    int green;
+    int blue;
+};
 
-void set_pixel(int x, int y, int red, int green, int blue)
+// all the pixels, in row order
+Pixel pixels[NUM_PIXELS];
+
+void set_pixel(int x, int y, Pixel color)
 {
     // there are y full rows before this pixel, and then x more pixels
-    int i = (y * SIZE + x) * 3;
-    pixels[i] = red;
-    pixels[i + 1] = green;
-    pixels[i + 2] = blue;
+    pixels[y * SIZE + x] = color;
 }
 
 int main()
 {
+    const Pixel RED = {255, 0, 0};
+    const Pixel WHITE = {255, 255, 255};
+
     for (int y = 0; y < SIZE; y++)
     {
         for (int x = 0; x < SIZE; x++)
@@ -56,18 +63,20 @@ int main()
             int square = x / 4 + y / 4;
             if (square % 2 == 0)
             {
-                set_pixel(x, y, 255, 0, 0); // red
+                set_pixel(x, y, RED);
             }
             else
             {
-                set_pixel(x, y, 255, 255, 255); // white
+                set_pixel(x, y, WHITE);
             }
         }
     }
 
     // print the array
-    for (int i = 0; i < NUM_VALUES; i++)
+    for (int i = 0; i < NUM_PIXELS; i++)
     {
-        cout << pixels[i] << '\n';
+        cout << pixels[i].red << ' '
+             << pixels[i].green << ' '
+             << pixels[i].blue << '\n';
     }
 }

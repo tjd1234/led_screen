@@ -6,8 +6,7 @@ Question 6
 
 Write a function that draws a filled-in rectangle:
 
-    void fill_rect(int x, int y, int width, int height,
-                   int red, int green, int blue)
+    void fill_rect(int x, int y, int width, int height, Pixel color)
 
 The top left corner of the rectangle is at (x, y).
 
@@ -26,6 +25,8 @@ Hints:
 
 - Green is 0 255 0, and orange is 255 140 0.
 - fill_rect should call your set_pixel function.
+- If you aren't using Pixels, replace the color parameter with three ints: red,
+  green, and blue.
 - The green rectangle covers columns 3 to 12, not 3 to 13. Do you see why?
 
 To compile and run this in the 2_pictures folder:

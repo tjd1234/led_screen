@@ -7,8 +7,8 @@ Question 1
 Make every pixel on the screen a random color. You should get a different
 picture each time you run the program.
 
-This solution stores the picture in one array of ints, in row order. That's just
-one way to do it.
+This solution stores the picture in an array of Pixels (as in
+red_4_struct_array). That's just one way to do it.
 
 Hints:
 
@@ -33,25 +33,34 @@ To compile and run this in the 2_pictures folder:
 using namespace std;
 
 const int SIZE = 32;
-const int NUM_VALUES = SIZE * SIZE * 3; // 3072
+const int NUM_PIXELS = SIZE * SIZE; // 1024
 
-// the red, green, and blue of each pixel, in row order
-int pixels[NUM_VALUES];
+struct Pixel
+{
+    int red;
+    int green;
+    int blue;
+};
+
+// all the pixels, in row order
+Pixel pixels[NUM_PIXELS];
 
 int main()
 {
     srand(time(0));
 
-    // every value is random, so it doesn't matter which are red, green, or
-    // blue
-    for (int i = 0; i < NUM_VALUES; i++)
+    for (int i = 0; i < NUM_PIXELS; i++)
     {
-        pixels[i] = rand() % 256;
+        pixels[i].red = rand() % 256;
+        pixels[i].green = rand() % 256;
+        pixels[i].blue = rand() % 256;
     }
 
     // print the array
-    for (int i = 0; i < NUM_VALUES; i++)
+    for (int i = 0; i < NUM_PIXELS; i++)
     {
-        cout << pixels[i] << '\n';
+        cout << pixels[i].red << ' '
+             << pixels[i].green << ' '
+             << pixels[i].blue << '\n';
     }
 }

@@ -8,19 +8,17 @@ and then compile and run it in this folder. For example, for question 1:
 
 Except for question 1, your screen should look the same as the picture.
 
-You can store the picture any way you like. [Lesson 1](../1_red_screen/README.md)
-shows some ways to do it.
+You can store the picture any way you like. For ideas, look back at
+[lesson 1](../1_red_screen/README.md), which stores a picture in five different
+ways and compares them. If you are not sure which to use, we recommend an array
+of Pixels (as in `red_4_struct_array`). This works well for most problems.
 
 Each question builds on the ones before it, so do them in order. You can copy
 code from your earlier answers.
 
 The solutions are in the files ending in `_sol.cpp`. Try each question yourself
 first, then use the solution as a hint, or to check your work. The solutions all
-use one array of ints, but yours don't have to. If your program has a `set_pixel`
-function like the ones in the solutions, then you can change how the picture is
-stored by changing just the array, `set_pixel`, and the code that uses the array
-directly, such as the printing loop. The code that draws the picture stays the
-same.
+use an array of Pixels, but yours don't have to.
 
 ## Question 1
 
@@ -73,8 +71,7 @@ Starter file: [problem_5.cpp](problem_5.cpp)
 
 Write a function that draws a filled-in rectangle:
 
-    void fill_rect(int x, int y, int width, int height,
-                   int red, int green, int blue)
+    void fill_rect(int x, int y, int width, int height, Pixel color)
 
 The top left corner of the rectangle is at (x, y).
 
