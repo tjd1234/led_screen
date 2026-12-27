@@ -1,0 +1,11 @@
+# compiled programs
+*.exe
+*.o
+*.out
+*.dSYM/
+examples/one_pixel
+examples/flag
+examples/bouncing_ball
+
+__pycache__/
+.DS_Store
