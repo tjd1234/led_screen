@@ -80,6 +80,22 @@ Ctrl-C:
 
 <img src="images/bouncing_ball.gif" width="400" alt="An orange square ball bouncing around the LED screen on a dark blue background">
 
+## Practice questions
+
+The `lessons` folder has practice questions, starting with very simple ones.
+Write your answer in `problem_1.cpp`, `problem_2.cpp`, and so on. Each question
+builds on the ones before it, so do them in order. To run your answer to
+question 1:
+
+    cd lessons
+    make problem_1
+    python3 ../screen.py ./problem_1
+
+The solutions are in the files ending in `_sol.cpp`. It's okay to look at them!
+Try each question yourself first, then use the solution as a hint if you're
+stuck, or to check your work when you're done. There is often more than one good
+answer, so yours may be different.
+
 ## If something goes wrong
 
 - **`make` says "No rule to make target":** check the spelling, and that
