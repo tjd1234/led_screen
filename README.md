@@ -85,7 +85,7 @@ Ctrl-C:
 The [lessons](lessons/README.md) folder has practice questions, starting with
 very simple ones, with pictures of what each one should look like:
 
-1. [A red screen, five ways](lessons/1_red_screen/README.md)
+1. [A red screen, six ways](lessons/1_red_screen/README.md)
 2. [Pictures](lessons/2_pictures/README.md)
 
 Each question has a starter file for you to write your answer in. They build on

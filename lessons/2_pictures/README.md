@@ -9,7 +9,7 @@ and then compile and run it in this folder. For example, for question 1:
 Except for question 1, your screen should look the same as the picture.
 
 You can store the picture any way you like. For ideas, look back at
-[lesson 1](../1_red_screen/README.md), which stores a picture in five different
+[lesson 1](../1_red_screen/README.md), which stores a picture in six different
 ways and compares them. If you are not sure which to use, we recommend an array
 of Pixels (as in `red_4_struct_array`). This works well for most problems.
 

@@ -1,7 +1,7 @@
-# Lesson 1: a red screen, five ways
+# Lesson 1: a red screen, six ways
 
 There is usually more than one way to write a program. In this lesson you'll
-write five programs that all do the same thing, make the entire screen red:
+write six programs that all do the same thing, make the entire screen red:
 
 <img src="images/red_screen.png" width="200" alt="An all red screen">
 
@@ -14,6 +14,7 @@ What's different is how each one stores the picture:
 | 3 | Three arrays of 1024 ints: red, green, and blue | [red_3_three_arrays.cpp](red_3_three_arrays.cpp) |
 | 4 | One array of 1024 `Pixel` structs | [red_4_struct_array.cpp](red_4_struct_array.cpp) |
 | 5 | A 2-dimensional array of `Pixel` structs | [red_5_struct_2d.cpp](red_5_struct_2d.cpp) |
+| 6 | The same as 4, but with `unsigned char`s instead of ints | [red_6_small_struct_array.cpp](red_6_small_struct_array.cpp) |
 
 Do them in order. Each starter file has some hints in it. Write your answer
 there, and then compile and run it in this folder. For example, for the first
@@ -27,7 +28,7 @@ first, then use the solution as a hint, or to check your work.
 
 ## Comparing them
 
-Try to finish all five programs before reading this.
+Try to finish all six programs before reading this.
 
 | | Pros | Cons |
 |---|---|---|
@@ -36,6 +37,7 @@ Try to finish all five programs before reading this.
 | **3. Three arrays** | Pixel `i` is at index `i` in each array. It's easy to work with just one color. | Each pixel is split up over three arrays. To copy or move a pixel you must remember to change all three. |
 | **4. Struct array** | A pixel is one thing: you can copy it with `=`, or pass it to a function. | You need to define the struct. The pixel at (x, y) is at index `y * 32 + x`. |
 | **5. 2D struct array** | `pixels[y][x]` is easy to read, with no index to calculate. | It's easy to mix up x and y. You usually need a loop inside a loop. |
+| **6. Smaller struct array** | Uses a quarter of the memory of 4: usually 3072 bytes instead of 12288. | You must convert the values to `int` to print them. A value that's too big, like 256, turns into a different number, often without any warning. |
 
 For a screen that's all red, the first way is probably the best: it's the
 shortest, and there's no reason to store the picture. But for more complex images and animations, storing the pixels is necessary.
