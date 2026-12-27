@@ -59,9 +59,21 @@ speed:
 
 ## Examples
 
-- `one_pixel.cpp`: lights one pixel
-- `flag.cpp`: stores a picture in an array, then prints it
-- `bouncing_ball.cpp`: an animation
+These are in the `examples` folder. Here is what you should see in your browser
+when you run them.
+
+`one_pixel.cpp` lights one pixel:
+
+<img src="images/one_pixel.png" width="400" alt="The LED screen with a single red pixel lit">
+
+`flag.cpp` stores a picture in an array, then prints it:
+
+<img src="images/flag.png" width="400" alt="The LED screen showing the flag of France">
+
+`bouncing_ball.cpp` is an animation. The ball keeps moving until you press
+Ctrl-C:
+
+<img src="images/bouncing_ball.gif" width="400" alt="An orange square ball bouncing around the LED screen on a dark blue background">
 
 ## If something goes wrong
 
