@@ -82,7 +82,8 @@ Ctrl-C:
 
 ## Practice questions
 
-The `lessons` folder has practice questions, starting with very simple ones.
+The `lessons` folder has [practice questions](lessons/README.md), starting with
+very simple ones, with pictures of what each one should look like.
 Write your answer in `problem_1.cpp`, `problem_2.cpp`, and so on. Each question
 builds on the ones before it, so do them in order. To run your answer to
 question 1:
