@@ -65,8 +65,7 @@ int main()
     // print the array; int() makes cout print numbers instead of characters
     for (int i = 0; i < NUM_PIXELS; i++)
     {
-        cout << int(pixels[i].red) << ' '
-             << int(pixels[i].green) << ' '
-             << int(pixels[i].blue) << '\n';
+        cout << format("{} {} {}\n", pixels[i].red, pixels[i].green,
+                       pixels[i].blue);
     }
 }
