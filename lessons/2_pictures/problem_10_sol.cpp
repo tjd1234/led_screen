@@ -45,6 +45,9 @@ struct Pixel
     int blue;
 };
 
+const Pixel BLACK = {0, 0, 0};
+const Pixel WHITE = {255, 255, 255};
+
 // all the pixels, in row order
 Pixel pixels[NUM_PIXELS];
 
@@ -57,11 +60,9 @@ void set_pixel(int x, int y, Pixel color)
 // turn off all the pixels
 void clear_pixels()
 {
-    const Pixel OFF = {0, 0, 0};
-
     for (int i = 0; i < NUM_PIXELS; i++)
     {
-        pixels[i] = OFF;
+        pixels[i] = BLACK;
     }
 }
 
@@ -78,8 +79,6 @@ void show()
 
 int main()
 {
-    const Pixel WHITE = {255, 255, 255};
-
     for (int x = 0; x < SIZE; x++)
     {
         clear_pixels();
